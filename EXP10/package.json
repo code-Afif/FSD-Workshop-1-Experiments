@@ -1,0 +1,23 @@
+{
+  "name": "exp10-student-api",
+  "version": "1.0.0",
+  "description": "Experiment 10: Clean Express + MongoDB Student REST API for GitHub Submission",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
